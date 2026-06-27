@@ -1,106 +1,181 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C81,50:1E88E5,100:42A5F5&height=250&section=header&text=CareShift%20Insights&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
+
 # 💙 CareShift Insights
 
-> Healthcare Workforce Analytics Dashboard built with Python, Pandas, Streamlit and Plotly
+### Healthcare Workforce Analytics Dashboard
 
-![Python](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-Visualisation-purple?style=for-the-badge)
+<p align="center">
 
----
+<img src="https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python">
+<img src="https://img.shields.io/badge/Pandas-Data%20Analytics-150458?style=for-the-badge&logo=pandas">
+<img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit">
+<img src="https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?style=for-the-badge&logo=plotly">
+<img src="https://img.shields.io/badge/License-MIT-success?style=for-the-badge">
 
-## 🌟 Project Overview
+</p>
 
-CareShift Insights is a healthcare workforce analytics dashboard designed to help care workers and healthcare providers monitor:
+### 📊 Transforming Healthcare Shift Data into Actionable Workforce Insights
 
-✅ Working Hours  
-✅ Holiday Hours  
-✅ Overtime Tracking  
-✅ Estimated Earnings  
-✅ Weekly Work Trends  
-✅ Workforce Insights
+*An interactive analytics dashboard built to help healthcare organisations monitor working hours, overtime, holidays, and estimated earnings.*
 
-The dashboard transforms simple shift records into interactive visual reports that support better workforce planning and decision-making.
+</div>
 
 ---
 
-## 📊 Key Features
+# 🌍 Overview
+
+**CareShift Insights** is an interactive workforce analytics dashboard that converts raw shift records into meaningful visual insights.
+
+The dashboard enables healthcare providers and care workers to better understand workforce performance through real-time analytics and easy-to-read visualisations.
+
+---
+
+# ✨ Features
 
 | Feature | Description |
-|----------|------------|
-| 🕒 Total Hours | Calculate total working hours |
-| 🌴 Holiday Tracking | Monitor holiday and leave hours |
-| ⏱️ Overtime Analysis | Identify overtime patterns |
-| 💷 Earnings Estimation | Calculate estimated earnings |
-| 📈 Weekly Trends | Visualise work activity over time |
-| 📋 Data Dashboard | Interactive workforce reporting |
+|----------|-------------|
+| 🕒 Working Hours Analytics | Track total worked hours |
+| 🌴 Holiday Management | Monitor annual leave and holiday hours |
+| ⏱ Overtime Analysis | Detect overtime trends and workload |
+| 💷 Earnings Estimation | Calculate estimated salary based on worked hours |
+| 📊 Interactive Dashboard | Dynamic charts and KPI cards |
+| 📈 Weekly Trends | Analyse workforce activity over time |
+| 📋 Workforce Summary | High-level operational insights |
 
 ---
 
-## 🛠️ Technology Stack
-
-| Technology | Purpose |
-|------------|---------|
-| Python | Core Programming |
-| Pandas | Data Analysis |
-| Streamlit | Dashboard Development |
-| Plotly | Interactive Charts |
-| CSV | Data Source |
-
----
-
-## 📈 Dashboard Visualisations
-
-### Weekly Hours Trend
-Track work patterns and workload over time.
-
-### Shift Type Breakdown
-Compare:
-- Regular Shifts
-- Overtime
-- Holiday Hours
-
-### Earnings Overview
-Analyse estimated earnings based on hours worked.
-
-### Workforce Summary
-View important workforce KPIs at a glance.
-
----
-
-## 📁 Project Structure
+# 🏗 Dashboard Workflow
 
 ```text
-careshift-insights
+Healthcare Shift Records
+           │
+           ▼
+      Data Cleaning
+           │
+           ▼
+      Data Processing
+           │
+           ▼
+    KPI Calculations
+           │
+           ▼
+ Interactive Dashboard
+           │
+           ▼
+Workforce Insights
+```
+
+---
+
+# 📊 Dashboard Components
+
+### 📈 Weekly Hours Trend
+
+Monitor workload patterns across different weeks.
+
+---
+
+### 💷 Earnings Dashboard
+
+Estimate earnings using:
+
+- Regular Hours
+- Holiday Hours
+- Overtime
+
+---
+
+### ⏱ Overtime Analysis
+
+Identify:
+
+- Extra working hours
+- Overtime distribution
+- Workload spikes
+
+---
+
+### 📋 Workforce KPIs
+
+Display:
+
+- Total Hours Worked
+- Holiday Hours
+- Overtime Hours
+- Estimated Salary
+- Average Weekly Hours
+
+---
+
+# 💻 Technology Stack
+
+| Technology | Purpose |
+|------------|----------|
+| 🐍 Python | Core Programming |
+| 🐼 Pandas | Data Processing |
+| 📊 Streamlit | Dashboard Development |
+| 📈 Plotly | Interactive Charts |
+| 📄 CSV | Data Source |
+
+---
+
+# 📁 Project Structure
+
+```text
+📦 CareShift-Insights
+
+├── 📄 app.py
+├── 📄 requirements.txt
+├── 📄 README.md
 │
-├── app.py
-├── README.md
-├── requirements.txt
-│
-├── sample_data
+├── 📂 sample_data
 │   └── shifts.csv
 │
-└── .streamlit
+├── 📂 screenshots
+│
+├── 📂 reports
+│
+└── 📂 .streamlit
     └── config.toml
 ```
 
 ---
 
-## 🚀 Installation
+# 📸 Preview
 
-Clone the repository:
+<div align="center">
+
+| Dashboard | Analytics |
+|-----------|-----------|
+| *(Add Dashboard Screenshot)* | *(Add Charts Screenshot)* |
+
+</div>
+
+---
+
+# 🚀 Installation
+
+Clone the repository
 
 ```bash
 git clone https://github.com/tasnem-tech/careshift-insights.git
 ```
 
-Install dependencies:
+Navigate into the project
+
+```bash
+cd careshift-insights
+```
+
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the dashboard:
+Launch the dashboard
 
 ```bash
 streamlit run app.py
@@ -108,33 +183,64 @@ streamlit run app.py
 
 ---
 
-## 💡 Skills Demonstrated
+# 📈 Skills Demonstrated
 
-- Data Cleaning
-- Data Analysis
-- Dashboard Development
-- Data Visualisation
-- Business Intelligence
-- Python Programming
-
----
-
-## 🔮 Future Improvements
-
-- PDF Report Export
-- Employee Performance Tracking
-- Payroll Analytics
-- Monthly Salary Comparison
-- Advanced Workforce Insights
+- 📊 Data Analytics
+- 📈 Interactive Dashboards
+- 🐍 Python Programming
+- 🐼 Pandas
+- 📉 Business Intelligence
+- 📋 Workforce Analytics
+- 📊 KPI Reporting
+- 📈 Data Visualisation
 
 ---
 
-## 👩‍💻 Author
+# 🌟 Why This Project?
 
-**Tasnem Islam Prome**
+This project demonstrates how operational healthcare data can be transformed into business intelligence.
 
-Data Analytics | IT Support | Healthcare Analytics
+It showcases:
+
+- ✔ Workforce analytics
+- ✔ KPI dashboard development
+- ✔ Interactive visualisation
+- ✔ Real-world data processing
+- ✔ Healthcare-focused reporting
 
 ---
 
-⭐ If you found this project interesting, consider giving it a star.
+# 🔮 Future Roadmap
+
+- 📄 PDF Report Export
+- 👥 Multi-Employee Dashboard
+- 📅 Monthly & Annual Analytics
+- 💰 Payroll Forecasting
+- 📱 Mobile Responsive Dashboard
+- ☁ Cloud Deployment
+- 🔐 Secure Login System
+- 🤖 AI Shift Forecasting
+
+---
+
+# 👩‍💻 Author
+
+## **Tasnem Islam Prome**
+
+### Data Analytics • Healthcare Technology • Python Developer
+
+<p align="center">
+<a href="https://github.com/tasnem-tech">
+<img src="https://img.shields.io/badge/GitHub-@tasnem--tech-black?style=for-the-badge&logo=github">
+</a>
+</p>
+
+---
+
+<div align="center">
+
+⭐ **If you found this project useful, consider giving it a Star!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:42A5F5,100:0F4C81&height=120&section=footer"/>
+
+</div>
